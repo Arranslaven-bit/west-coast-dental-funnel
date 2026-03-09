@@ -3,29 +3,219 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>West coast dental | Implant Funnel</title>
-<meta name="description" content="Visit our dental clinics in your Los Angeles and surrounding areas! New patients and walk-ins are welcomed.">
+<title>West Coast Dental Consultation Funnel</title>
 <style>
-:root{--primary:#038;--accent:#555d66;--bg:#40464d;--ink:#111827;}
-*{box-sizing:border-box} body{margin:0;font-family:'Kristen ITC',Segoe UI,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#fff 20%,var(--bg));color:var(--ink);line-height:1.6}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}.nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e5e7eb;z-index:10}
-.nav-in{display:flex;justify-content:space-between;align-items:center;padding:14px 0}.logo{max-height:48px;max-width:180px;object-fit:contain}
-.btn{display:inline-block;background:var(--primary);color:#fff;text-decoration:none;padding:13px 20px;border-radius:10px;font-weight:700;transition:.25s}.btn:hover{transform:translateY(-2px);background:var(--accent)}
-.hero{padding:74px 0 48px}.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}.hero h1{font-size:clamp(2rem,4.7vw,3.4rem);line-height:1.12}.hero-img{width:100%;border-radius:22px;min-height:300px;object-fit:cover;box-shadow:0 14px 36px rgba(0,0,0,.15)}
-.section{padding:54px 0}.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 8px 20px rgba(17,24,39,.06)}
-.lead{background:#0f172a;color:#f8fafc;padding:30px;border-radius:20px}.lead input{width:100%;padding:12px;border-radius:9px;border:1px solid #334155;background:#0b1220;color:#fff;margin:8px 0 12px}
-.final{background:var(--primary);color:#fff;text-align:center;padding:40px;border-radius:24px}.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
-@media(max-width:920px){.grid,.split,.cards{grid-template-columns:1fr}}
+:root {
+  --primary: #038;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --bg: #40464d;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, Cambria, 'Times New Roman', serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.section { padding: 56px 0; }
+.hero {
+  background: radial-gradient(circle at center, #6f89a8 0%, var(--primary) 60%);
+  color: #f8fafc;
+  text-align: center;
+  padding: 36px 0 52px;
+}
+.brand-logo { max-height: 56px; max-width: 220px; object-fit: contain; margin-bottom: 20px; }
+.hero h1 {
+  margin: 0 auto 14px;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  max-width: 900px;
+  line-height: 1.12;
+}
+.sub { font-size: 1.22rem; margin: 0 auto 28px; max-width: 860px; font-family: 'Trebuchet MS', Arial, sans-serif; }
+.video-box {
+  width: min(860px, 100%);
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  border: 2px solid #dbeafe;
+  background: #020617;
+  margin: 0 auto 30px;
+  display: grid;
+  place-items: center;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+.cta {
+  display: inline-block;
+  background: #f8fafc;
+  color: #123863;
+  text-decoration: none;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  padding: 16px 42px;
+  border-radius: 999px;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, .25);
+}
+.center { text-align: center; }
+h2 { font-size: clamp(1.8rem, 4vw, 3rem); margin: 0 0 18px; text-align: center; }
+h3 { margin: 0 0 12px; font-size: 1.25rem; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.card {
+  background: var(--surface);
+  border: 1px solid #d5dbe4;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, .08);
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+.placeholder {
+  background: #0b1220;
+  color: #f8fafc;
+  border: 2px solid #eab308;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16/10;
+  font-weight: 700;
+}
+.review { font-family: 'Trebuchet MS', Arial, sans-serif; color: var(--muted); line-height: 1.6; }
+.about {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 28px;
+  align-items: start;
+}
+.about-photo { width: 100%; border-radius: 34px; object-fit: cover; min-height: 360px; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+.stat {
+  text-align: center;
+  border: 1px solid #d5dbe4;
+  border-radius: 12px;
+  padding: 12px;
+  background: #f8fafc;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+.stat b { font-size: 1.4rem; display: block; color: #123863; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.step-num {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #123863;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+.booking {
+  border: 1px solid #d5dbe4;
+  border-radius: 16px;
+  background: #fff;
+  padding: 22px;
+  min-height: 340px;
+}
+.book-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.book-left { padding: 22px; border-right: 5px solid #38bdf8; font-family: 'Trebuchet MS', Arial, sans-serif; }
+.book-right { padding: 22px; font-family: 'Trebuchet MS', Arial, sans-serif; }
+.muted { color: var(--muted); }
+@media (max-width: 920px){
+  .grid3, .steps, .about, .book-grid { grid-template-columns: 1fr; }
+  .book-left { border-right: 0; border-bottom: 5px solid #38bdf8; }
+}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap nav-in"><div><img class="logo" src="https://www.westcoastdental.com/wp-content/uploads/2021/02/WCD-LOGO-3.png" alt="West coast dental logo"></div><a class="btn" href="#cta">Book Consultation</a></div></nav>
-<header class="hero wrap reveal"><div class="grid"><div><h1>F</h1><p>Visit our dental clinics in your Los Angeles and surrounding areas! New patients and walk-ins are welcomed.</p><a class="btn" href="#cta">See If You're a Fit</a></div><div><img class="hero-img" src="https://www.westcoastdental.com/wp-content/uploads/2026/01/top-back-img.webp" alt="West coast dental hero image"></div></div></header>
-<section class="section wrap reveal"><div class="split"><article class="card"><h2>The Problem</h2><ul><li>You are tired of quick fixes that never truly solve the problem.</li></ul></article><article class="card"><h2>The Transformation</h2><ul><li>At West Coast Dental, we believe that a visit to the dentist should be as pleasant and stress-free as possible. That’s why our Los Angeles, CA dental office was designed to keep patient comfort in mind. Whether you need to schedule a general checkup or require more extensive dental work, we’ll address any concerns you might have prior to treatment and answer all of your questions in a relaxed, pressure-free setting. At our dental practice, we offer:</li><li>Welcome to West Coast Dental, where you’ll find caring dentists and specialists, with the latest technology, dedicated to providing quality care and great smiles that last. Whether you are looking for a cleaning in Covina, veneers in Valencia or braces in Baldwin Park, we have locations across the greater Los Angeles area, many offering extended and weekend hours.</li><li>Our services include: children’s dentistry, cosmetic dentistry, orthodontics, dental specialties and general dentistry, so we can take care of all of your families’ smiles.</li><li>Valid at West Coast Dental affiliated locations. Offer ends May 31, 2024. Offer valid only for treatment scheduled prior to application. Cannot be combined with other offers or discounts. Not valid for patients enrolled in a prepaid plan, Medicaid, or Medi-Cal Dental.</li></ul></article></div></section>
-<section class="section wrap reveal"><article class="card"><h2>The Method</h2><p>West coast dental follows a clear, personalized treatment process that removes guesswork and helps you achieve predictable, natural-looking outcomes.</p><p><strong>Pricing:</strong> $100 / $400 / $75 / $400,</p></article></section>
-<section class="section wrap reveal"><h2>Patient Proof</h2><div class="cards"><article class="card"><p>"Se habla Espa&#241;ol We love our patients, and the feeling is mutual."</p><span>Verified Patient</span></article><article class="card"><p>"West Coast Dental is an established dental practice with a modern approach to oral care."</p><span>Verified Patient</span></article><article class="card"><p>"Our goal is to provide quality care to every patient who walks through our doors, and we achieve this objective through attentiveness, open communication, and patient education."</p><span>Verified Patient</span></article></div></section>
-<section class="section wrap reveal"><div class="lead"><h2>Free Implant Readiness Guide</h2><p>Get the checklist that helps you avoid mistakes and choose the right treatment path.</p><label>Email</label><input type="email" placeholder="you@example.com"><button class="btn" type="button">Send My Guide</button></div></section>
-<section class="section wrap reveal"><article class="card"><h2>About West coast dental</h2><p> Dental Services, Greater LA area | West Coast Dental Skip to content Open evenings and Saturdays for your convenience. Book an appointment here ! 888-329-8111 Locations Services Preventative Dentistry Dental Cleanings, Exams And X-Rays Dental Sealants Fluoride Treatments General Dentistry Custom Dentures Sedation Dentistry Dental Crowns Dental Fillings Tooth Extraction Silent Nite&#174; Cosmetic Dentistry Dental Implants Dental Veneers Teeth Whitening Dental Bridges Dental Specialties Oral Surgery C</p></article></section>
-<section class="section wrap reveal" id="cta"><div class="final"><h2>Ready To Feel Confident Again?</h2><p>Book a consultation and get your personalized plan.</p><p><a class="btn" href="https://www.westcoastdental.com">Book Now</a></p></div></section>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.16});document.querySelectorAll('.reveal').forEach(x=>io.observe(x));</script>
-</body></html>
+  <header class="hero">
+    <div class="wrap">
+      <div><img src="https://www.westcoastdental.com/wp-content/uploads/2021/02/WCD-LOGO-3.png" alt="West Coast Dental logo" class="brand-logo"></div>
+      <h1>Discover How Missing Teeth Can Become A Confident Smile In As Little As 90 Days</h1>
+      <p class="sub">Watch this short video to see the exact implant process, expected timeline, and who qualifies for a private consultation</p>
+      <div class="video-box">VSL VIDEO PLACEHOLDER</div>
+      <a class="cta" href="#book">SCHEDULE YOUR CONSULTATION</a>
+    </div>
+  </header>
+
+  <section class="section wrap">
+    <h2>REAL BEFORE AND AFTER RESULTS</h2>
+    <div class="grid3">
+      <div class="placeholder">BEFORE AND AFTER PHOTO PLACEHOLDER</div>
+      <div class="placeholder">BEFORE AND AFTER PHOTO PLACEHOLDER</div>
+      <div class="placeholder">BEFORE AND AFTER PHOTO PLACEHOLDER</div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <p class="center" style="font-family: 'Trebuchet MS', Arial, sans-serif; font-weight: 800; font-size: 1.5rem;">5000 PLUS HAPPY PATIENTS</p>
+    <h2>HEAR FROM THOUSANDS OF HAPPY PATIENTS</h2>
+    <div class="grid3" style="margin-bottom:22px;">
+      <div class="placeholder">PATIENT VIDEO PLACEHOLDER</div>
+      <div class="placeholder">PATIENT VIDEO PLACEHOLDER</div>
+      <div class="placeholder">PATIENT VIDEO PLACEHOLDER</div>
+      <div class="placeholder">PATIENT VIDEO PLACEHOLDER</div>
+      <div class="placeholder">PATIENT VIDEO PLACEHOLDER</div>
+      <div class="placeholder">PATIENT VIDEO PLACEHOLDER</div>
+    </div>
+    <p class="center" style="font-family: 'Trebuchet MS', Arial, sans-serif; font-weight: 800; font-size: 1.4rem;">98 POINT 4 PERCENT OF REVIEWERS WOULD REFER US</p>
+    <div class="grid3">
+      <article class="card review"><p>Five star patient care with clear communication and confident results</p><b>Patient Review</b><small>One week ago</small></article>
+      <article class="card review"><p>The team made every step simple and stress free from consult to final smile</p><b>Patient Review</b><small>Two weeks ago</small></article>
+      <article class="card review"><p>Professional guidance clear pricing and beautiful outcomes that feel natural</p><b>Patient Review</b><small>One month ago</small></article>
+    </div>
+    <div class="center" style="margin-top:28px;"><a class="cta" href="#book">SCHEDULE YOUR CONSULTATION</a></div>
+  </section>
+
+  <section class="section wrap">
+    <div class="about">
+      <div><img src="https://www.westcoastdental.com/wp-content/uploads/2026/01/top-back-img.webp" alt="West Coast Dental team" class="about-photo"></div>
+      <div>
+        <p class="muted" style="font-family: 'Trebuchet MS', Arial, sans-serif; font-size:1.2rem; margin:0 0 8px;">About Us</p>
+        <h2 style="text-align:left; margin-bottom:10px;">West Coast Dental</h2>
+        <p class="muted" style="font-family: 'Trebuchet MS', Arial, sans-serif;"> Dental Services, Greater LA area | West Coast Dental Skip to content Open evenings and Saturdays for your convenience. Book an appointment here ! 888-329-8111 Locations Services Preventative Dentistry Dental Cleanings, Exams And X-Rays Dental Sealants Fluoride Treatments General Dentistry Custom Dentures Sedation Dentistry Dental Crowns Dental Fillings Tooth Extraction Silent Nite&#174; Cosmetic Dentistry Dental Implants Dental Veneers Teeth Whitening Dental Bridges Dental Specialties Oral Surgery C</p>
+        <div class="stats">
+          <div class="stat"><b>5000 PLUS</b><span>Implants placed</span></div>
+          <div class="stat"><b>2000 PLUS</b><span>Smile makeovers</span></div>
+          <div class="stat"><b>98 POINT 4</b><span>Positive reviews</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <h2>WHAT WE WILL COVER ON YOUR CONSULTATION</h2>
+    <div class="steps">
+      <article class="card"><div class="step-num">1</div><h3>Your custom treatment plan</h3><p class="muted">You will learn the ideal implant approach for your goals and oral health needs</p></article>
+      <article class="card"><div class="step-num">2</div><h3>Timeline and process</h3><p class="muted">You will see every stage of care with clear milestones and expectations</p></article>
+      <article class="card"><div class="step-num">3</div><h3>Pricing and options</h3><p class="muted">You will review investment options and payment paths with full transparency</p></article>
+      <article class="card"><div class="step-num">4</div><h3>Smile preview</h3><p class="muted">You will understand what your restored smile can look and feel like</p></article>
+      <article class="card"><div class="step-num">5</div><h3>Comfort support</h3><p class="muted">You will learn comfort options that help create a calm and confident experience</p></article>
+      <article class="card"><div class="step-num">6</div><h3>Next step scheduling</h3><p class="muted">You will leave with a clear personalized plan for what happens next</p></article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="book">
+    <h2>FIND A TIME TO SPEAK WITH US</h2>
+    <div class="booking">
+      <div class="book-grid">
+        <div class="book-left">
+          <p class="muted" style="font-weight:700; margin-top:0;">West Coast Dental</p>
+          <h3 style="font-size:2rem; margin-bottom:8px;">Consultation Page</h3>
+          <p class="muted">30 minute call</p>
+          <p class="muted">Phone consultation</p>
+          <p class="muted">This area is a scheduling placeholder and can be replaced with your booking widget</p>
+        </div>
+        <div class="book-right">
+          <h3>Select date and time</h3>
+          <div class="card" style="min-height:220px; display:grid; place-items:center; font-weight:700;">CALENDAR WIDGET PLACEHOLDER</div>
+          <p class="muted" style="margin-top:14px;">Time zone will auto detect for each visitor</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
